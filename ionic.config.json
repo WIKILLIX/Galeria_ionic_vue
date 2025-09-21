@@ -1,0 +1,7 @@
+{
+  "name": "hybridGalleryApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
