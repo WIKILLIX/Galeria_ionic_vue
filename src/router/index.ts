@@ -1,31 +1,31 @@
 import { createRouter, createWebHistory } from '@ionic/vue-router';
 import { RouteRecordRaw } from 'vue-router';
-import TabsPage from '../views/TabsPage.vue'
+import HomePage from '../views/home/HomePage.vue'
 
 const routes: Array<RouteRecordRaw> = [
   {
     path: '/',
-    redirect: '/tabs/tab1'
+    redirect: '/home/home'
   },
   {
-    path: '/tabs/',
-    component: TabsPage,
+    path: '/home/',
+    component: HomePage,
     children: [
       {
         path: '',
-        redirect: '/tabs/tab1'
+        redirect: '/home/home'
       },
       {
-        path: 'tab1',
-        component: () => import('@/views/Tab1Page.vue')
+        path: 'home',
+        component: () => import('@/views/home/DashBoard.vue')
       },
       {
-        path: 'tab2',
-        component: () => import('@/views/Tab2Page.vue')
+        path: 'camera',
+        component: () => import('@/views/camera/CameraPage.vue')
       },
       {
-        path: 'tab3',
-        component: () => import('@/views/Tab3Page.vue')
+        path: 'gallery',
+        component: () => import('@/views/gallery/GalleryPage.vue')
       }
     ]
   }
